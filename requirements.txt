@@ -1,0 +1,8 @@
+Flask>=2.2
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-JWT-Extended
+psycopg2-binary
+celery[redis]
+redis
+gunicorn
